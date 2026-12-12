@@ -1,4 +1,4 @@
-# Agent XYZ — LMADF 2.0
+# LMADF — Lean Multi-Agent Development Framework (2.0)
 
 **Lean Multi-Agent Development Framework (LMADF)** is a portable, instruction-only skill for coordinating AI coding agents across substantial software projects.
 
@@ -6,7 +6,13 @@ It provides a Founder-led, Manager-coordinated operating model for planning, sco
 
 LMADF is designed for OpenAI Codex, GitHub Copilot, Claude Code, Cursor, Google Antigravity, Gemini CLI, and other tools that support the open Agent Skills format. Host-specific behavior and installation paths vary; consult each tool's documentation.
 
-This repository contains the reusable skill and reference playbooks—not a sample application, hosted orchestrator, or complete project workspace.
+This repository (Agent XYZ) contains the reusable skill and reference playbooks—not a sample application, hosted orchestrator, or complete project workspace.
+
+## Why LMADF?
+
+LMADF helps developers and technical leads coordinate multi-agent AI-assisted software engineering with a shared source of truth, clear ownership, persistent context handoffs, Git-based collaboration, and evidence-based quality gates. It is a lightweight development methodology and portable Agent Skill, rather than an orchestration runtime.
+
+Use LMADF when working across multiple AI coding agents, dividing frontend and backend responsibilities, recovering interrupted sessions, or reviewing implementation before release.
 
 ## What's new in 2.0
 
@@ -66,6 +72,16 @@ LMADF follows the open Agent Skills directory format: YAML frontmatter, a SKILL.
 - [Cursor skills](https://cursor.com/docs/context/skills)
 - [Google Antigravity](https://antigravity.google/docs/skills)
 - [Gemini CLI Agent Skills](https://geminicli.com/docs/cli/skills/)
+
+## Frequently asked questions
+
+**What does LMADF stand for?** Lean Multi-Agent Development Framework.
+
+**Is LMADF an AI agent orchestration library?** No. It is an instruction-only framework for coordinating software development agents through a Founder-led, Manager-coordinated workflow. Execution depends on the host coding tools.
+
+**Can LMADF work with multiple coding assistants?** Yes, it is designed as a portable Agent Skill; installation and capabilities vary by host. See the installation guide above.
+
+**Who maintains LMADF?** See the [repository owner and maintainer profile](https://github.com/sxroot).
 
 ## Community and contributions
 
